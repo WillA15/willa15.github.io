@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-12-02",
   "races": [
     {
       "round": 15,
@@ -247,11 +247,7 @@
           "start": "2026-11-29T16:00:00Z"
         }
       ],
-      "watchFor": [
-        "Each tyre set is capped at 27 laps, so all 57-lap runners must make at least two pit stops.",
-        "Verstappen and Russell bring their Las Vegas war of words back to Qatar, where they also fell out in 2024.",
-        "The fight for second is tight: Verstappen has 304 points, Hamilton 267, and Russell and Norris 264 each."
-      ]
+      "watchFor": []
     },
     {
       "round": 23,
@@ -282,44 +278,48 @@
           "start": "2026-12-06T13:00:00Z"
         }
       ],
-      "watchFor": []
+      "watchFor": [
+        "Red Bull and McLaren arrive level on 456 points for third in the teams' standings, and McLaren must outscore Red Bull because Red Bull win the tiebreak.",
+        "Russell (282) locks up third in the drivers' table with second place or better; Hamilton is seven points back and Norris eight.",
+        "Pirelli bring the softest C3, C4 and C5 tyres, and cooler evening running could make the C5 a genuine race tyre."
+      ]
     }
   ],
   "headlines": [
     {
-      "date": "2026-11-25",
-      "title": "Williams found to have slightly overspent the 2025 cost cap",
-      "whyItMatters": "The FIA says the roughly 0.5% overspend brought no advantage, but Williams will pay a fine and lose a little wind tunnel and CFD time over the next year.",
+      "date": "2026-12-02",
+      "title": "Red Bull and McLaren head to the finale tied for third in the teams' title",
+      "whyItMatters": "Both sit on 456 points with Ferrari already safe in second, so Sunday's race decides a big chunk of prize money as well as bragging rights.",
       "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/fia-confirm-williams-minor-overspend-breach-in-2025-cost-cap-review.12rGorQ1pzc6aH0LX2WdLZ"
+      "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP"
     },
     {
-      "date": "2026-11-25",
-      "title": "Pirelli caps every tyre set at 27 laps for Qatar",
-      "whyItMatters": "Lusail is so tough on tyres that every driver will be forced into at least two stops, with only the hardest C1, C2 and C3 compounds on offer.",
+      "date": "2026-12-02",
+      "title": "Verstappen signs up for the Daytona 24 Hours in a Mercedes GT3",
+      "whyItMatters": "The Red Bull driver will share the car with Dani Juncadella and Jules Gounon in late January, his latest sports car outing away from F1.",
       "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/explained-why-theres-a-27-lap-limit-on-tyres-for-the-qatar-grand-prix.4oeu38BqJh1h7llxUeILBe"
+      "url": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e"
     },
     {
-      "date": "2026-11-25",
-      "title": "Ferrari tension simmers after Leclerc tipped Hamilton into a spin in Vegas",
-      "whyItMatters": "Team boss Fred Vasseur called the clash unacceptable, and Thursday's media day in Qatar is the first chance to hear whether there are consequences.",
+      "date": "2026-12-02",
+      "title": "Alonso says Newey and Honda give him hope after a seven-point season",
+      "whyItMatters": "Staying on for 2027, Alonso compares Aston Martin's struggles to his Honda years at McLaren but believes the chassis is strong and the engine can be fixed faster this time.",
       "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-qatar-grand-prix.1bXINUYO8R8X3K7DjINr1A"
+      "url": "https://www.formula1.com/en/latest/article/i-have-more-hope-now-alonso-on-why-he-believes-aston-martin-and-honda-can-turn-their-fortunes-around.4cVMnfMaWaV1hG6GAQUrsO"
     },
     {
-      "date": "2026-11-24",
-      "title": "The Russell\u2013Verstappen rivalry boils over in Las Vegas",
-      "whyItMatters": "After banging wheels in practice and trading sharp words, the pair head into the final two races with no sign of a truce.",
+      "date": "2026-12-02",
+      "title": "Freddie Slater gets a full day in Audi's car at the post-season test",
+      "whyItMatters": "The 18-year-old Audi junior had car trouble cut short both of his practice outings this year, so the Yas Marina test is his first proper run.",
       "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/was-russell-playing-mind-games-with-himself-before-verstappens-victory-in-las-vegas.3ZYU5SCNPd2f2JQIKr7LlM"
+      "url": "https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m"
     },
     {
-      "date": "2026-11-24",
-      "title": "Camara stays with Haas to the finish, giving up his F2 title bid",
-      "whyItMatters": "Audi junior Freddie Slater takes Camara's F2 seat for the last two rounds, while Camara keeps racing in F1 ahead of his full-time Haas drive in 2027.",
+      "date": "2026-12-01",
+      "title": "Did Mercedes handle Russell's damaged Qatar race the right way?",
+      "whyItMatters": "Russell started on pole but hit Lindblad's front wing on lap 2, and Jolyon Palmer asks whether Antonelli's radio offer to hand over the win was ever real.",
       "source": "Formula1.com",
-      "url": "https://www.formula1.com/en/latest/article/audi-backed-slater-to-take-over-camaras-f2-seat-for-final-two-rounds-in-qatar-and-abu-dhabi.3F0sq83OoErm2IjBqsncqu"
+      "url": "https://www.formula1.com/en/latest/article/was-antonellis-offer-to-give-up-qatar-win-for-russell-genuine.1nSmW55966lY1BdnEYxB3i"
     }
   ]
 }
